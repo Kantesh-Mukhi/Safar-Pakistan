@@ -1,142 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ResumeCraft — Build Your Professional Resume in Minutes</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safar Pakistan</title>
+<style>
+body { margin: 0; font-family: Arial, sans-serif; background: #FBF8F3; color: #1C1C1C; }
+a { color: black; text-decoration: none; }
+h2{ font-family: Georgia, serif; color: #1B2430; }
+
+header { display: flex; justify-content: space-between; align-items: center;
+         padding: 15px 30px; background: rgb(255, 255, 255); }
+.logo { color: #0F4C3A; margin: 0; }
+nav a { color: #634b4b; margin: 12px; }
+.btn { background: #F4A050; border-radius: 20px; padding: 12px 24px; text-align: center; }
+
+.hero { padding: 120px 30px;background-color: #4c220f;
+        background-image: linear-gradient(rgba(8,35,28,.8), rgba(8,35,28,.3)),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=80"); }
+.hero h1 { font-size: 54px; font-family: Georgia, serif; color: #aef749; margin-top: 20px; }
+.hero p { max-width: 700px; font-size: 20px; color: #a8faf7; margin-bottom: 40px; }
+
+.search { background: white; color: #1C1C1C; padding: 25px; border-radius: 16px; align-items: end; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+select, input { width: 100%; box-sizing: border-box; padding: 12px; margin-top: 6px;
+                border: 1px solid #E5E7EB; border-radius: 10px; font-size: 16px; font-family: Arial, sans-serif; }
+
+.section { padding: 60px 30px; background: white; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.small-title { color: #0E6B75; font-weight: bold; }
+.tile { height: 220px; border-radius: 14px; display: flex; align-items: flex-end; }
+.tile a { width: 100%; }
+.tile p { margin: 0; width: 100%; padding: 10px 15px; color: white;
+          background: rgba(20,30,40,.55); border-radius: 0 0 14px 14px; }
+</style>
 </head>
 <body>
 
-  <header>
-    <div class="wrap">
-      <a href="index.html" class="logo">📄 ResumeCraft</a>
-      <nav>
-        <a href="index.html" class="active">Home</a>
-        <a href="templates.html">Templates</a>
-        <a href="builder.html">Builder</a>
-        <a href="about.html">About Us</a>
-      </nav>
-      <a href="signup.html" class="btn">Sign Up</a>
-    </div>
-  </header>
+<header>
+  <h2 class="logo">Safar Pakistan</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Destinations</a>
+    <a href="#">Packages</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+  <a class="btn" href="#">Book Now</a>
+</header>
 
-  <main>
-    <section class="hero">
-      <div class="wrap">
-        <div>
-          <h1>Build Your Professional Resume in Minutes</h1>
-          <p>Designed for university students and fresh graduates. Pick a recruiter-ready layout, enter your education and projects, and download a clean A4 PDF without formatting headaches.</p>
-          <div class="buttons">
-            <a href="builder.html" class="btn">Create Resume</a>
-            <a href="templates.html" class="btn outline">View Templates</a>
-          </div>
-        </div>
-        <img src="C:\Users\Administrator\Downloads\hero.svg" alt="Resume mockup preview">
-      </div>
-    </section>
+<div class="hero">
+  <h1>Discover the Beauty of Pakistan</h1>
+  <p>Thoughtfully paced mountain expeditions and coastal escapes across northern peaks and southern shores for young travellers and families.</p>
 
-    <section class="gray center">
-      <div class="wrap">
-        <h2>Why ResumeCraft</h2>
-        <p>Everything you need to turn coursework, internships, and campus projects into an interview-ready CV.</p>
-        <div class="grid">
-          <div class="card">
-            <div class="icon">⚡</div>
-            <h3>Easy to Use</h3>
-            <p>Guided form fields for education, skills, and internships update your live A4 preview as you type.</p>
-          </div>
-          <div class="card">
-            <div class="icon">🏅</div>
-            <h3>Professional Templates</h3>
-            <p>Clean, recruiter-approved layouts with clear hierarchy that pass applicant tracking systems effortlessly.</p>
-          </div>
-          <div class="card">
-            <div class="icon">📑</div>
-            <h3>Download as PDF</h3>
-            <p>Print or save a crisp, margin-accurate A4 PDF ready to attach to job portals and email applications.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+  <div class="search">
+    <label>Destination
+      <select>
+        <option>Skardu</option><option>Hunza</option><option>Fairy Meadows</option>
+        <option>Swat</option><option>Gwadar</option><option>Karachi Coast</option>
+      </select>
+    </label>
+    <label>Travel Date <input type="date"></label>
+    <label>Travellers
+      <select>
+        <option> Solo</option><option>Couple</option><option>3-4 Friends</option>
+        <option>5+ Family Group</option>
+      </select>
+    </label>
+    <a class="btn" href="#">Search Trips</a>
+  </div>
+</div>
 
-    <section class="center">
-      <div class="wrap">
-        <h2>How It Works</h2>
-        <p>Go from blank page to job-ready resume in three straightforward steps.</p>
-        <div class="grid">
-          <div class="card">
-            <span class="num">1</span>
-            <h3>Choose a Template</h3>
-            <p>Browse Classic, Modern, Creative, or Minimal layouts—or start from scratch in the Blank Builder.</p>
-          </div>
-          <div class="card">
-            <span class="num">2</span>
-            <h3>Fill in Your Details</h3>
-            <p>Add your degree, coursework, internships, and technical skills with instant side-by-side preview.</p>
-          </div>
-          <div class="card">
-            <span class="num green">3</span>
-            <h3>Print or Download</h3>
-            <p>Pick your accent color and export a clean A4 PDF ready for campus placements and recruiters.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+<div class="section">
+  <p class="small-title">Field Journal</p>
+  <h2>Moments Across the Map</h2>
+  <p>Captured by our travellers and guides from the Karakoram Highway to the Makran Coast.</p>
 
-    <section class="gray center">
-      <div class="wrap">
-        <h2>Popular Graduate Templates</h2>
-        <p>Preview three of our most-used layouts for internships and first roles. <a href="templates.html"><b>Explore all 4 templates →</b></a></p>
-        <div class="grid">
-          <a href="template1.html" class="card template">
-            <img src="#" alt="Classic template">
-            <div>Classic <span>Use Template</span></div>
-          </a>
-          <a href="template2.html" class="card template">
-            <img src="#" alt="Modern template">
-            <div>Modern <span>Use Template</span></div>
-          </a>
-          <a href="template3.html" class="card template">
-            <img src="#" alt="Minimal template">
-            <div>Minimal <span>Use Template</span></div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="wrap">
-        <div>
-          <h2>Ready to Craft Your First Resume?</h2>
-          <p>Start with a structured template or build from scratch—completely free for students.</p>
-        </div>
-        <div class="buttons">
-          <a href="templates.html" class="btn">Create Resume Now</a>
-          <a href="builder.html" class="btn light">Build From Scratch</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <div>
-        <a href="index.html" class="logo">📄 ResumeCraft</a>
-        <p>Helping students and fresh graduates land their<br>first career opportunity.</p>
-      </div>
-      <div class="links">
-        <a href="index.html">Home</a>
-        <a href="templates.html">Templates</a>
-        <a href="builder.html">Blank Builder</a>
-        <a href="about.html">About Us</a>
-      </div>
-      <div>
-        <a href="signup.html"><b>Create a Free Account</b></a>
-        <p>© 2026 ResumeCraft. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-</body>
-</html>
+  <div class="grid">
+    <div class="tile"><a href="#"><p>Passu Cones, Upper Hunza</p></a></div>
+    <div class="tile" style="background: rgb(255, 5, 5)"><p>Attabad Lake, Hunza</p></div>
+    <div class="tile" style="background: rgb(255, 5, 5)"><p>Deosai Plains, Skardu</p></div>
+    <div class="tile" style="background: rgb(255, 5, 5)"><p>Hingol Canyon, Makran</p></div>
+    <div class="tile" style="background: rgb(255, 5, 5)"><p>Fairy Meadows, Diamer</p></div>
+    <div class="tile" style="background: rgb(255, 5, 5)"><p>Kund Malir, Balochistan</p></div>
+  </div>
+</div>
