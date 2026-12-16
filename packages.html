@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safar Pakistan</title>
+<style>
+  body { margin: 0; font-family: Arial, sans-serif; background: #FBF8F3; color: #1C1C1C; }
+  a { color: black; text-decoration: none; }
+  h2 { font-family: Georgia, serif; color: #1B2430; }
+
+  header { display: flex; justify-content: space-between; align-items: center;
+           padding: 15px 30px; background: white; }
+  .logo { color: #0F4C3A; margin: 0; }
+  nav a { color: #634b4b; margin: 12px; }
+  .btn { background: #F4A050; border-radius: 20px; padding: 12px 24px; text-align: center; }
+
+.packages { background: #EAF3EE; padding: 90px 30px; }
+.wrap { max-width: 1110px; margin: 0 auto; }
+.small-title { color: #0E6B75; font-weight: bold; }
+.sub { max-width: 560px; color: #4B5563; line-height: 1.6; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; margin-top: 40px; }
+
+.pack { display: flex; flex-direction: column; background: white; border: 1px solid #E5E7EB;
+        border-radius: 16px; padding: 30px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.pack.popular { border-color: #0F4C3A; box-shadow: 0 6px 16px rgba(15,76,58,.2); }
+
+.top { display: flex; justify-content: space-between; align-items: center; }
+.label { margin: 0; font-size: 13px; color: #0E6B75; }
+.badge { background: #0F4C3A; color: white; font-size: 12px; font-weight: bold;
+         padding: 5px 12px; border-radius: 20px; }
+
+.pack h3 { margin: 10px 0 15px; font: 28px Georgia, serif; color: #1B2430; }
+.price { margin: 0 0 25px; padding-bottom: 25px; border-bottom: 1px solid #E5E7EB;
+         font: 30px Georgia, serif; color: #0F4C3A; }
+.price small { font: 13px Arial, sans-serif; color: #4B5563; }
+
+.pack ul { list-style: none; margin: 0 0 30px; padding: 0; flex: 1; }
+.pack li { display: flex; align-items: center; gap: 10px;
+           margin-bottom: 14px; color: #4B5563; font-size: 15px; }
+.tick { width: 16px; height: 16px; border: 1.5px solid #0F4C3A; border-radius: 50%;
+        color: #0F4C3A; font-size: 10px; text-align: center; line-height: 16px; }
+
+.view { background: #F4A050; border-radius: 8px; padding: 14px; text-align: center; }
+
+  footer { background: #0F4D3D; color: #A7F3D0; padding: 40px 30px; }
+  footer h3 { color: white; }
+  footer a { display: block; color: #A7F3D0; margin-bottom: 10px; }
+  footer .b { text-align: right; }
+  .copyright { margin-top: 30px; text-align: center; }
+</style>
+</head>
+<body>
+
+<header>
+  <h2 class="logo">Safar Pakistan</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="destination.html">Destinations</a>
+    <a href="packages.html">Packages</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a class="btn" href="contact.html">Book Now</a>
+</header>
+
+<div class="packages">
+  <div class="wrap">
+    <p class="small-title">Transparent PKR Pricing</p>
+    <h2>Curated Tour Packages</h2>
+    <p class="sub">All-inclusive itineraries with vetted hotels, private transport, and experienced local guides.</p>
+
+    <div class="grid">
+      <div class="pack">
+        <p class="label">3-Day Weekend</p>
+        <h3>Swat & Murree Retreat</h3>
+        <p class="price">PKR 34,500 <small>per person</small></p>
+        <ul>
+          <li><span class="tick">✓</span> Private AC coaster from Islamabad</li>
+          <li><span class="tick">✓</span> 2 nights in 3-star pine-view lodge</li>
+          <li><span class="tick">✓</span> Daily breakfast & Malam Jabba chairlift</li>
+          <li><span class="tick">✓</span> Dedicated local tour guide</li>
+        </ul>
+        <a class="view" href="#">View Details</a>
+      </div>
+
+      <div class="pack popular">
+        <div class="top">
+          <p class="label">5-Day Classic</p>
+          <span class="badge">Most Popular</span>
+        </div>
+        <h3>Hunza & Attabad Explorer</h3>
+        <p class="price">PKR 68,500 <small>per person</small></p>
+        <ul>
+          <li><span class="tick">✓</span> 4×4 Prado & highway transfers</li>
+          <li><span class="tick">✓</span> 4 nights boutique Karimabad hotel</li>
+          <li><span class="tick">✓</span> Breakfast, dinner & Attabad boat ride</li>
+          <li><span class="tick">✓</span> Baltit Fort & Passu Cones entry</li>
+        </ul>
+        <a class="view" href="#">View Details</a>
+      </div>
+
+      <div class="pack">
+        <p class="label">7-Day Expedition</p>
+        <h3>Grand Karakoram & Skardu</h3>
+        <p class="price">PKR 112,000 <small>per person</small></p>
+        <ul>
+          <li><span class="tick">✓</span> Return domestic flight or 4×4 convoy</li>
+          <li><span class="tick">✓</span> 6 nights lakeside & valley resorts</li>
+          <li><span class="tick">✓</span> All meals, Deosai jeep & Kachura tour</li>
+          <li><span class="tick">✓</span> Senior expedition leader & first-aid kit</li>
+        </ul>
+        <a class="view" href="#">View Details</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="grid">
+    <div>
+      <h3>Safar Pakistan</h3>
+      <p>Guided small-group and family journeys across northern mountain valleys and southern coastal highways since 2018.</p>
+    </div>
+
+    <div class="b">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="destination.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <p class="copyright">&copy; 2026 Safar Pakistan. All rights reserved. Licensed by Department of Tourist Services, Islamabad.</p>
+</footer>
+
+</body>
+</html>
