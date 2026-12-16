@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safar Pakistan</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #FBF8F3; color: #1C1C1C; }
+  a { color: black; text-decoration: none; }
+  h2 { font-family: Georgia, serif; color: #1B2430; }
+
+  header { display: flex; justify-content: space-between; align-items: center;
+           padding: 15px 30px; background: white; }
+  .logo { color: #0F4C3A; margin: 0; }
+  nav a { color: #634b4b; margin: 12px; }
+  .btn { background: #F4A050; border-radius: 20px; padding: 12px 24px; text-align: center }
+
+  .section { padding: 60px 30px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px; }
+  .small-title { color: #0E6B75; font-weight: bold; }
+  .head { display: flex; justify-content: space-between; align-items:flex-end; margin-bottom: 30px; }
+  .sub { max-width: 560px; color: #4B5563; line-height: 1.6; }
+  .compare { font-weight: bold; color: #0F4C3A; }
+
+  .dest { background: white; border: 1px solid #E5E7EB; border-radius: 14px; ;
+          box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  .photo { height: 280px; background-color: #4F7A34; }
+  .info { padding: 20px; }
+  .row { display: flex; justify-content: space-between; margin-bottom: 10px; }
+  .row h3 { margin: 0; font-size: 18px; }
+  .tag { background: #CFF4FC; color: #0E6B75; font-size: 12px; padding: 4px 10px; border-radius: 20px; }
+  .info p { margin: 0; color: #4B5563; font-size: 14px; line-height: 1.6; }
+
+footer { background: #0F4D3D; color: #A7F3D0; padding: 40px 30px; }
+footer h3 { color: white; }
+footer a { display: block; color: #A7F3D0; margin-bottom: 10px;}
+footer .b{ text-align: right; }
+.copyright { margin-top: 30px; text-align: center; }
+</style>
+</head>
+<body>
+
+<header>
+  <h2 class="logo">Safar Pakistan</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Destinations</a>
+    <a href="#">Packages</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+  <a class="btn" href="#">Book Now</a>
+</header>
+
+<div class="section">
+  <div class="head">
+    <div>
+      <p class="small-title">North to South</p>
+      <h2>Popular Destinations</h2>
+      <p class="sub">From Karakoram glacier valleys to the Arabian Sea cliffs, explore six regions loved by families and solo explorers alike.</p>
+    </div>
+    <a class="compare" href="#">Compare packages →</a>
+  </div>
+
+  <div class="grid">
+    <div class="dest">
+      <div class="photo" style="background-image: url('images/hunza.jpg')"></div>
+      <div class="info">
+        <div class="row"><h3>Hunza</h3><div class="tag">Gilgit-Baltistan</div></div>
+        <p>Ancient stone forts, terraced apricot orchards, and sweeping views of Rakaposhi and Passu Cones.</p>
+      </div>
+    </div>
+
+    <div class="dest">
+      <div class="photo" style="background-image: url('images/skardu.jpg')"></div>
+      <div class="info">
+        <div class="row"><h3>Skardu</h3><div class="tag">Baltistan</div></div>
+        <p>Mirror-still alpine lakes, Deosai's wildflower plateau, and the high-altitude gateway to K2.</p>
+      </div>
+    </div>
+
+    <div class="dest">
+      <div class="photo" style="background-image: url('images/swat.jpg')"></div>
+      <div class="info">
+        <div class="row"><h3>Swat</h3><div class="tag">Khyber Pakhtunkhwa</div></div>
+        <p>Emerald rivers, Malam Jabba pine slopes, and tranquil valleys rich with Gandhara heritage.</p>
+      </div>
+    </div>
+
+    <div class="dest">
+      <div class="photo" style="background-image: url('images/naran.jpg')"></div>
+      <div class="info">
+        <div class="row"><h3>Naran Kaghan</h3><div class="tag">Hazara</div></div>
+        <p>Lake Saif-ul-Mulook, Babusar Top panoramas, and crisp cedar-scented summer air for families.</p>
+      </div>
+    </div>
+
+    <div class="dest">
+      <div class="photo" style="background-image: url('images/murree.jpg')"></div>
+      <div class="info">
+        <div class="row"><h3>Murree</h3><div class="tag">Galyat</div></div>
+        <p>Misty Himalayan pine ridges and easy weekend retreats just a short drive from Islamabad.</p>
+      </div>
+    </div>
+
+    <div class="dest">
+      <div class="photo" style="background-image: url('images/gwadar.jpg')"></div>
+      <div class="info">
+        <div class="row"><h3>Gwadar</h3><div class="tag">Balochistan</div></div>
+        <p>Dramatic sandstone Hammerhead cliffs and pristine Arabian Sea coves along the Makran coast.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="grid">
+    <div>
+      <h3>Safar Pakistan</h3>
+      <p>Guided small-group and family journeys across northern mountain valleys and southern coastal highways since 2018.</p>
+    </div>
+
+    <div class="b">
+      <h3>Quick Links</h3>
+      <a href="#">Home</a>
+      <a href="#">Destinations</a>
+      <a href="#">Packages</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+   </div>
+  <p class="copyright">&copy; 2026 Safar Pakistan. All rights reserved. Licensed by Department of Tourist Services, Islamabad.</p>
+</footer>
+
+</body>
+</html>
