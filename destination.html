@@ -9,33 +9,31 @@
   a { color: black; text-decoration: none; }
   h2 { font-family: Georgia, serif; color: #1B2430; }
 
-  header { display: flex; justify-content: space-between; align-items: center;
-           padding: 15px 30px; background: white; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background: white; }
   .logo { color: #0F4C3A; margin: 0; }
   nav a { color: #634b4b; margin: 12px; }
-  .btn { background: #F4A050; border-radius: 20px; padding: 12px 24px; text-align: center }
+  .btn { background: #F4A050; border-radius: 20px; padding: 12px 24px; text-align: center; }
 
   .section { padding: 60px 30px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px; }
+  .head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 30px; }
   .small-title { color: #0E6B75; font-weight: bold; }
-  .head { display: flex; justify-content: space-between; align-items:flex-end; margin-bottom: 30px; }
   .sub { max-width: 560px; color: #4B5563; line-height: 1.6; }
   .compare { font-weight: bold; color: #0F4C3A; }
 
-  .dest { background: white; border: 1px solid #E5E7EB; border-radius: 14px; ;
-          box-shadow: 0 2px 8px rgba(0,0,0,.08); }
-  .photo { height: 280px; background-color: #4F7A34; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px; }
+  .dest { background: white; border: 1px solid #E5E7EB; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  .photo { display: block; width: 100%; height: 280px; object-fit: cover; background: #4F7A34; }
   .info { padding: 20px; }
   .row { display: flex; justify-content: space-between; margin-bottom: 10px; }
   .row h3 { margin: 0; font-size: 18px; }
   .tag { background: #CFF4FC; color: #0E6B75; font-size: 12px; padding: 4px 10px; border-radius: 20px; }
   .info p { margin: 0; color: #4B5563; font-size: 14px; line-height: 1.6; }
 
-footer { background: #0F4D3D; color: #A7F3D0; padding: 40px 30px; }
-footer h3 { color: white; }
-footer a { display: block; color: #A7F3D0; margin-bottom: 10px;}
-footer .b{ text-align: right; }
-.copyright { margin-top: 30px; text-align: center; }
+  footer { background: #0F4D3D; color: #A7F3D0; padding: 40px 30px; }
+  footer h3 { color: white; }
+  footer a { display: block; color: #A7F3D0; margin-bottom: 10px; }
+  footer .b { text-align: right; }
+  .copyright { margin-top: 30px; text-align: center; }
 </style>
 </head>
 <body>
@@ -43,13 +41,12 @@ footer .b{ text-align: right; }
 <header>
   <h2 class="logo">Safar Pakistan</h2>
   <nav>
-    <a href="#">Home</a>
-    <a href="#">Destinations</a>
-    <a href="#">Packages</a>
-    <a href="#">About</a>
-    <a href="#">Contact</a>
+    <a href="index.html">Home</a>
+    <a href="destination.html">Destinations</a>
+    <a href="packages.html">Packages</a>
+    <a href="contact.html">Contact</a>
   </nav>
-  <a class="btn" href="#">Book Now</a>
+  <a class="btn" href="contact.html">Book Now</a>
 </header>
 
 <div class="section">
@@ -64,7 +61,7 @@ footer .b{ text-align: right; }
 
   <div class="grid">
     <div class="dest">
-      <div class="photo" style="background-image: url('images/hunza.jpg')"></div>
+      <img class="photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVV8hO8Gid15yyiAPOFsptDoO-qEawv8yALYdrfMPwVw&s=10" alt="Hunza">
       <div class="info">
         <div class="row"><h3>Hunza</h3><div class="tag">Gilgit-Baltistan</div></div>
         <p>Ancient stone forts, terraced apricot orchards, and sweeping views of Rakaposhi and Passu Cones.</p>
@@ -72,7 +69,7 @@ footer .b{ text-align: right; }
     </div>
 
     <div class="dest">
-      <div class="photo" style="background-image: url('images/skardu.jpg')"></div>
+      <img class="photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh548rCV8sAqsRygsuRgh74TupeEsWj3JwzIRuK4_11A&s=10" alt="Skardu">
       <div class="info">
         <div class="row"><h3>Skardu</h3><div class="tag">Baltistan</div></div>
         <p>Mirror-still alpine lakes, Deosai's wildflower plateau, and the high-altitude gateway to K2.</p>
@@ -80,7 +77,7 @@ footer .b{ text-align: right; }
     </div>
 
     <div class="dest">
-      <div class="photo" style="background-image: url('images/swat.jpg')"></div>
+      <img class="photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgFhZRCaCNZldZCoOSKt9sWNmumaEfTQVUgYmh5aJh8A&s=10" alt="Swat">
       <div class="info">
         <div class="row"><h3>Swat</h3><div class="tag">Khyber Pakhtunkhwa</div></div>
         <p>Emerald rivers, Malam Jabba pine slopes, and tranquil valleys rich with Gandhara heritage.</p>
@@ -88,7 +85,7 @@ footer .b{ text-align: right; }
     </div>
 
     <div class="dest">
-      <div class="photo" style="background-image: url('images/naran.jpg')"></div>
+      <img class="photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQJvEa2s_vuOTGJtQ5KWnE6zRLDxeP73ctaTHKuSCiIA&s=10" alt="Naran Kaghan">
       <div class="info">
         <div class="row"><h3>Naran Kaghan</h3><div class="tag">Hazara</div></div>
         <p>Lake Saif-ul-Mulook, Babusar Top panoramas, and crisp cedar-scented summer air for families.</p>
@@ -96,7 +93,7 @@ footer .b{ text-align: right; }
     </div>
 
     <div class="dest">
-      <div class="photo" style="background-image: url('images/murree.jpg')"></div>
+      <img class="photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-hmvaebas0aNXj9VwqnMWXLdhKmqFI6XylZZqUtOuwg&s=10" alt="Murree">
       <div class="info">
         <div class="row"><h3>Murree</h3><div class="tag">Galyat</div></div>
         <p>Misty Himalayan pine ridges and easy weekend retreats just a short drive from Islamabad.</p>
@@ -104,7 +101,7 @@ footer .b{ text-align: right; }
     </div>
 
     <div class="dest">
-      <div class="photo" style="background-image: url('images/gwadar.jpg')"></div>
+      <img class="photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToZw1ba4KQkhmk9ltG51CFMtlOYACYwC92lEIOIK9OyQ&s=10" alt="Gwadar">
       <div class="info">
         <div class="row"><h3>Gwadar</h3><div class="tag">Balochistan</div></div>
         <p>Dramatic sandstone Hammerhead cliffs and pristine Arabian Sea coves along the Makran coast.</p>
@@ -122,13 +119,12 @@ footer .b{ text-align: right; }
 
     <div class="b">
       <h3>Quick Links</h3>
-      <a href="#">Home</a>
-      <a href="#">Destinations</a>
-      <a href="#">Packages</a>
-      <a href="#">About</a>
-      <a href="#">Contact</a>
+      <a href="index.html">Home</a>
+      <a href="destination.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
     </div>
-   </div>
+  </div>
   <p class="copyright">&copy; 2026 Safar Pakistan. All rights reserved. Licensed by Department of Tourist Services, Islamabad.</p>
 </footer>
 
